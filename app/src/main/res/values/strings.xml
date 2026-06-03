@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">NumiApp</string>
+    <string name="splash_title">NUMI</string>
+    <string name="login_greeting">¡Bienvenido a Numi!</string>
+    <string name="login_enter">Comenzar aventura</string>
+    <string name="retos_title">RETOS</string>
+    <string name="unlock_six_digits">JUGAR CON 6 CIFRAS</string>
+    <string name="hide_six_digits">REGRESAR A 3 CIFRAS</string>
+    <string name="review_button">REVISAR</string>
+    <string name="listen_button">ESCUCHAR</string>
+    <string name="reset_progress">REINICIAR PROGRESO</string>
+    <string name="home_ready_title">Tu mesa de juego está lista</string>
+    <string name="home_ready_subtitle">Elige un reto para empezar y gana NumiCoins jugando.</string>
+    <string name="home_zone_title">ZONA NUMI</string>
+    <string name="home_zone_subtitle">Practica a tu ritmo con retos divertidos.</string>
+</resources>
